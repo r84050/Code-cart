@@ -1,0 +1,146 @@
+[
+ {
+  "id": "ecom-starter",
+  "title": "E-commerce Starter",
+  "price": 599,
+  "stack": "React, Node.js",
+  "desc": "Storefront with cart, product pages and order flow. Clean, commented code.",
+  "file": "ecom-starter.zip",
+  "features": [
+   "Clean, commented source code",
+   "Works on React, Node.js",
+   "Easy to customize"
+  ],
+  "steps": [
+   "Download and unzip the file",
+   "Open README.md and install the dependencies",
+   "Run the project and customize it"
+  ],
+  "includes": [
+   "Full source code",
+   "README.md",
+   "License file"
+  ],
+  "code": "ecom-starter/\n  src/\n  README.md\n  LICENSE"
+ },
+ {
+  "id": "portfolio-kit",
+  "title": "Portfolio Website Kit",
+  "price": 249,
+  "stack": "HTML, CSS, JS",
+  "desc": "Five responsive portfolio layouts with dark mode and contact form.",
+  "file": "portfolio-kit.zip",
+  "features": [
+   "Clean, commented source code",
+   "Works on HTML, CSS, JS",
+   "Easy to customize"
+  ],
+  "steps": [
+   "Download and unzip the file",
+   "Open README.md and install the dependencies",
+   "Run the project and customize it"
+  ],
+  "includes": [
+   "Full source code",
+   "README.md",
+   "License file"
+  ],
+  "code": "portfolio-kit/\n  src/\n  README.md\n  LICENSE"
+ },
+ {
+  "id": "admin-dash",
+  "title": "Admin Dashboard",
+  "price": 399,
+  "stack": "HTML, CSS, JS",
+  "desc": "Charts, tables, forms and sidebar layout. No framework needed.",
+  "file": "admin-dash.zip",
+  "features": [
+   "Clean, commented source code",
+   "Works on HTML, CSS, JS",
+   "Easy to customize"
+  ],
+  "steps": [
+   "Download and unzip the file",
+   "Open README.md and install the dependencies",
+   "Run the project and customize it"
+  ],
+  "includes": [
+   "Full source code",
+   "README.md",
+   "License file"
+  ],
+  "code": "admin-dash/\n  src/\n  README.md\n  LICENSE"
+ },
+ {
+  "id": "billing-py",
+  "title": "Billing Software",
+  "price": 549,
+  "stack": "Python, SQLite",
+  "desc": "Desktop billing app with invoices, stock and PDF export.",
+  "file": "billing-py.zip",
+  "features": [
+   "Clean, commented source code",
+   "Works on Python, SQLite",
+   "Easy to customize"
+  ],
+  "steps": [
+   "Download and unzip the file",
+   "Open README.md and install the dependencies",
+   "Run the project and customize it"
+  ],
+  "includes": [
+   "Full source code",
+   "README.md",
+   "License file"
+  ],
+  "code": "billing-py/\n  src/\n  README.md\n  LICENSE"
+ },
+ {
+  "id": "auth-boilerplate",
+  "title": "Auth Boilerplate",
+  "price": 349,
+  "stack": "Node.js, Express",
+  "desc": "Signup, login, password reset and JWT sessions, ready to plug in.",
+  "file": "auth-boilerplate.zip",
+  "features": [
+   "Clean, commented source code",
+   "Works on Node.js, Express",
+   "Easy to customize"
+  ],
+  "steps": [
+   "Download and unzip the file",
+   "Open README.md and install the dependencies",
+   "Run the project and customize it"
+  ],
+  "includes": [
+   "Full source code",
+   "README.md",
+   "License file"
+  ],
+  "code": "auth-boilerplate/\n  src/\n  README.md\n  LICENSE"
+ },
+ {
+  "id": "landing-pack",
+  "title": "Landing Page Pack",
+  "price": 299,
+  "stack": "HTML, CSS",
+  "desc": "Ten landing page sections you can mix and match.",
+  "file": "landing-pack.zip",
+  "features": [
+   "Clean, commented source code",
+   "Works on HTML, CSS",
+   "Easy to customize"
+  ],
+  "steps": [
+   "Download and unzip the file",
+   "Open README.md and install the dependencies",
+   "Run the project and customize it"
+  ],
+  "includes": [
+   "Full source code",
+   "README.md",
+   "License file"
+  ],
+  "code": "landing-pack/\n  src/\n  README.md\n  LICENSE"
+ }
+]
